@@ -2,7 +2,7 @@
 const FEATURES = [
   { key: 'home', label: '首页', href: '/home/' },
   { key: 'translate', label: '语言互译', href: '/translate/' },
-  { key: 'music', label: '音乐解析', href: '/music/' },
+  { key: 'music', label: '音乐解密', href: '/music/' },
   { key: 'organize', label: '文件整理', href: '/organize/' },
   { key: 'dedup', label: '文件查重', href: '/dedup/' },
   { key: 'pet', label: '桌面宠宠', href: '/pet/' },

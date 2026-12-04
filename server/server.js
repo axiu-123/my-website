@@ -6,7 +6,6 @@ const express = require('express');
 const config = require('./config');
 
 const translateRouter = require('./routes/translate');
-const musicRouter = require('./routes/music');
 const petllmRouter = require('./routes/petllm');
 
 const PUBLIC_DIR = path.join(__dirname, '..', 'public');
@@ -192,7 +191,6 @@ app.use(express.static(PUBLIC_DIR));
 
 // API 路由
 app.use('/api/translate', translateRouter);
-app.use('/api/music', musicRouter);
 app.use('/api/pet/llm', petllmRouter);
 
 // 健康检查

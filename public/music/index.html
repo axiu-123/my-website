@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>音乐解析下载 · 多功能聚合站</title>
+<title>本地音乐解密 · 多功能聚合站</title>
 <link rel="stylesheet" href="/assets/style.css" />
 <style>
   .card { border: 1px solid var(--border, #e3e3e8); border-radius: 10px; padding: 10px 12px; margin-bottom: 10px; background: var(--panel-2, #fafafd); }
@@ -21,34 +21,10 @@
   <div class="panel">
     <h2>📂 本地加密歌曲 → MP3</h2>
     <p class="desc">选择你电脑/手机里「会员下载」的加密歌曲：网易云 <b>.ncm</b>，QQ 音乐 <b>.qmc / .qmc0 / .qmc3 / .qmcflac / .qmcogg / .mflac / .mgg / .bkcmp3 / .bkcflac / .tkm</b>。解密与转码<b>全部在你的浏览器本地完成</b>，文件不会上传任何服务器。</p>
+    <p class="note">本页只做<b>本地文件解密与转码</b>：不联网、不上传、不需要账号，也<b>不提供在线歌曲搜索 / 链接解析</b>。</p>
     <input type="file" id="fileInput" multiple accept=".ncm,.qmc,.qmc0,.qmc3,.qmcflac,.qmcogg,.mflac,.mgg,.bkcmp3,.bkcflac,.tkm" />
     <div id="fileList" style="margin-top:12px;"></div>
     <p class="note">仅用于转换你已合法获取的个人音频做备份。无损格式（flac / m4a）可「下载原格式」或「转 MP3」（转码在本地浏览器进行，较长歌曲稍慢，手机可能吃力）。</p>
-  </div>
-
-  <div class="panel">
-    <h2>🔗 在线链接解析（已不可靠，保留备用）</h2>
-    <p class="desc">支持 QQ音乐 与 网易云音乐 的歌曲链接/ID 解析。注意：第三方公开解析源大多已失效或被平台风控，<b>搜索 / 直链很可能失败</b>；推荐用上面的「本地文件」方式。</p>
-
-    <label>平台</label>
-    <select id="platform">
-      <option value="netease">网易云音乐</option>
-      <option value="qq">QQ音乐</option>
-    </select>
-
-    <label>搜索歌曲（可选，自动获取 ID）</label>
-    <div class="row">
-      <input type="text" id="kw" placeholder="如：周杰伦 晴天" />
-      <button class="ghost" id="search" style="flex:0 0 auto;">搜索</button>
-    </div>
-    <div id="searchResult" style="margin-top:10px;"></div>
-
-    <label>歌曲链接或 ID</label>
-    <input type="text" id="input" placeholder="粘贴分享链接，或填写歌曲 ID" />
-
-    <button class="primary" id="parse">解析并获取下载链接</button>
-    <div class="result" id="out" style="display:none;"></div>
-    <p class="note">说明：解析依赖第三方公开解析源，可能因平台风控而失效；可在 <code>server/config.js</code> 或 <code>.env</code> 中替换为自建/合规的解析服务。下载由服务端代理音频流并命名为 .mp3，规避跨域与防盗链。</p>
   </div>
 </main>
 <footer class="foot">多功能聚合站</footer>

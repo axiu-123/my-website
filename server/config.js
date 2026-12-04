@@ -37,19 +37,6 @@ const config = {
     fallbackEnabled: true,
   },
 
-  // 音乐解析服务（第三方解析源，可替换为你自建/合规的服务）
-  music: {
-    // 默认公共解析源（可能随时失效，建议在 config.js 中替换为自建服务）
-    neteaseEndpoint:
-      process.env.MUSIC_NETCLOUD_ENDPOINT ||
-      'https://api.imjad.cn/cloudmusic/',
-    qqEndpoint:
-      process.env.MUSIC_QQ_ENDPOINT ||
-      'https://api.imjad.cn/qqmusic/',
-    // 解析后音频的直连下载是否需要本服务做代理（解决跨域/防盗链）
-    proxyDownload: process.env.MUSIC_PROXY_DOWNLOAD !== 'false',
-  },
-
   // 翻译服务：多源自动兜底（详见 routes/translate.js 顶部说明）
   translate: {
     // 源优先级，逗号分隔；留空使用默认 bing,google,google2,simply,mymemory
